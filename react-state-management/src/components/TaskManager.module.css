@@ -1,0 +1,51 @@
+.container {
+  padding: 30px;
+  max-width: 500px;
+  margin: 40px auto;
+  min-height: 300px;
+}
+
+.light {
+  background: #fff;
+  color: #000;
+}
+
+.dark {
+  background: #242629;
+  color: #fff;
+}
+
+.container h2 {
+  margin-bottom: 20px;
+}
+
+.container input {
+  padding: 8px;
+  margin-right: 8px;
+  width: 200px;
+}
+
+.container button {
+  padding: 8px 16px;
+  cursor: pointer;
+}
+
+.container ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+}
+
+.container li {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px;
+  margin: 8px 0;
+  background: rgba(128, 128, 128, 0.1);
+  border-radius: 4px;
+}
+
+.container li button {
+  padding: 2px 10px;
+  font-size: 18px;
+}
